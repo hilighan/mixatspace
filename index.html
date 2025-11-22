@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Página Web</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="stilos2.css" />
+    <link rel="stylesheet" href="bandera.css" />
+    <link rel="stylesheet" href="robot.css" />
+    <script src="script.js"></script>
+    <script defer src="robot.js"></script>
+  </head>
+
+  <body class="bg-cover bg-center bg-no-repeat min-h-screen" 
+      style="background-image: url('fondo.jpg')">
+
+    <!-- <div class="flex h-screen"> -->
+    <div class="flex min-h-screen">
+    
+      <div class="flex-1 p-4 main-area">
+        <!-- Contenido de la página -->
+        <div class="contenido-radio text-center mt-40">
+          <h1 class="titulo-radio">My biography</h1>
+          <p class="descripcion-radio">
+            Hola! Soy Kael, mucho gusto! Soy un apasionado de la música coreana,
+            en especial del old K-pop de la segunda generación (¡Generation 2
+            para los que saben!). Me encanta todo lo relacionado con las webs,
+            la codificacion y la tecnología. Mi signo zodiacal es Libra, lo que
+            me hace un incognito para mis amigos, pero también tengo mi lado
+            serio cuando se trata de cosas importantes. Me gusta explorar
+            diferentes aspectos de la vida y aprender nuevas cosas.
+          </p>
+        </div>
+
+
+
+        <img
+          src="bandera.jpg"
+          alt="Bandera de Corea del Sur"
+          class="mx-auto mt-12 rounded shadow-lg w-40 bandera-frente"
+        />
+
+        <div id="video" class="flex justify-center mt-10">
+          <div class="video-container">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/h0qN-o0nxWs?si=Y3vfP5y4eIS_wpyY"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="robot">
+          <div class="cabeza"></div>
+          <div class="cuerpo"></div>
+          <div class="brazo-izquierdo"></div>
+          <div class="brazo-derecho"></div>
+          <div class="pierna-izquierda"></div>
+          <div class="pierna-derecha"></div>
+        </div>
+
+      </div>
+    </div>
+  </body>
+</html>
